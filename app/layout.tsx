@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Next.js Examples",
-  description: "Next.js examples for Zod validation and useEffect.",
+  description: "Next.js examples for Zod validation, useEffect, and useMemo.",
 };
 
 export default function RootLayout({

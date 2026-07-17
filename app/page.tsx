@@ -11,6 +11,11 @@ const examples = [
     title: "useEffect 浏览器状态",
     description: "在客户端组件中读取浏览器 API、注册监听，并清理副作用。",
   },
+  {
+    href: "/use-memo",
+    title: "useMemo 派生数据",
+    description: "缓存筛选、排序和汇总结果，避免无关状态更新时重复计算。",
+  },
 ];
 
 export default function Home() {
