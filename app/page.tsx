@@ -16,6 +16,11 @@ const examples = [
     title: "useMemo 派生数据",
     description: "缓存筛选、排序和汇总结果，避免无关状态更新时重复计算。",
   },
+  {
+    href: "/use-ref",
+    title: "useRef DOM 与可变值",
+    description: "访问 DOM 节点，并保存跨渲染但不触发渲染的可变数据。",
+  },
 ];
 
 export default function Home() {
